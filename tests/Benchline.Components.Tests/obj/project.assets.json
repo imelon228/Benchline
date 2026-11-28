@@ -2924,11 +2924,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\tests\\Benchline.Components.Tests\\Benchline.Components.Tests.csproj",
+      "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\Benchline\\tests\\Benchline.Components.Tests\\Benchline.Components.Tests.csproj",
       "projectName": "Benchline.Components.Tests",
-      "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\tests\\Benchline.Components.Tests\\Benchline.Components.Tests.csproj",
+      "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\tests\\Benchline.Components.Tests\\Benchline.Components.Tests.csproj",
       "packagesPath": "C:\\Users\\aidyn\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\tests\\Benchline.Components.Tests\\obj\\",
+      "outputPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\tests\\Benchline.Components.Tests\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -2948,11 +2948,11 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Client\\Benchline.Client.csproj": {
-              "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Client\\Benchline.Client.csproj"
+            "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Client\\Benchline.Client.csproj": {
+              "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Client\\Benchline.Client.csproj"
             },
-            "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Components\\Benchline.Components.csproj": {
-              "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Components\\Benchline.Components.csproj"
+            "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Components\\Benchline.Components.csproj": {
+              "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Components\\Benchline.Components.csproj"
             }
           }
         }

@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Contracts\\Benchline.Contracts.csproj",
+      "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Contracts\\Benchline.Contracts.csproj",
       "projectName": "Benchline.Contracts",
-      "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Contracts\\Benchline.Contracts.csproj",
+      "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Contracts\\Benchline.Contracts.csproj",
       "packagesPath": "C:\\Users\\aidyn\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Contracts\\obj\\",
+      "outputPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Contracts\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

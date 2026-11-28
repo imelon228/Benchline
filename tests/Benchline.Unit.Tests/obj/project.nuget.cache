@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "8e4Zpmsorjs=",
+  "dgSpecHash": "30yi+j846e4=",
   "success": true,
-  "projectFilePath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\tests\\Benchline.Unit.Tests\\Benchline.Unit.Tests.csproj",
+  "projectFilePath": "C:\\Users\\aidyn\\Desktop\\Benchline\\tests\\Benchline.Unit.Tests\\Benchline.Unit.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\aidyn\\.nuget\\packages\\castle.core\\5.1.1\\castle.core.5.1.1.nupkg.sha512",
     "C:\\Users\\aidyn\\.nuget\\packages\\coverlet.collector\\6.0.4\\coverlet.collector.6.0.4.nupkg.sha512",

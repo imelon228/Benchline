@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Api\\Benchline.Api.csproj": {}
+    "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Api\\Benchline.Api.csproj": {}
   },
   "projects": {
-    "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Api\\Benchline.Api.csproj": {
+    "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Api\\Benchline.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Api\\Benchline.Api.csproj",
+        "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Api\\Benchline.Api.csproj",
         "projectName": "Benchline.Api",
-        "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Api\\Benchline.Api.csproj",
+        "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Api\\Benchline.Api.csproj",
         "packagesPath": "C:\\Users\\aidyn\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Api\\obj\\",
+        "outputPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Api\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -31,14 +31,14 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Client\\Benchline.Client.csproj": {
-                "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Client\\Benchline.Client.csproj"
+              "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Client\\Benchline.Client.csproj": {
+                "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Client\\Benchline.Client.csproj"
               },
-              "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Contracts\\Benchline.Contracts.csproj": {
-                "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Contracts\\Benchline.Contracts.csproj"
+              "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Contracts\\Benchline.Contracts.csproj": {
+                "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Contracts\\Benchline.Contracts.csproj"
               },
-              "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Infrastructure\\Benchline.Infrastructure.csproj": {
-                "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Infrastructure\\Benchline.Infrastructure.csproj"
+              "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Infrastructure\\Benchline.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Infrastructure\\Benchline.Infrastructure.csproj"
               }
             }
           }
@@ -511,14 +511,14 @@
         }
       }
     },
-    "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Application\\Benchline.Application.csproj": {
+    "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Application\\Benchline.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Application\\Benchline.Application.csproj",
+        "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Application\\Benchline.Application.csproj",
         "projectName": "Benchline.Application",
-        "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Application\\Benchline.Application.csproj",
+        "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Application\\Benchline.Application.csproj",
         "packagesPath": "C:\\Users\\aidyn\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Application\\obj\\",
+        "outputPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -538,8 +538,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Domain\\Benchline.Domain.csproj": {
-                "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Domain\\Benchline.Domain.csproj"
+              "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Domain\\Benchline.Domain.csproj": {
+                "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Domain\\Benchline.Domain.csproj"
               }
             }
           }
@@ -855,14 +855,14 @@
         }
       }
     },
-    "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Client\\Benchline.Client.csproj": {
+    "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Client\\Benchline.Client.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Client\\Benchline.Client.csproj",
+        "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Client\\Benchline.Client.csproj",
         "projectName": "Benchline.Client",
-        "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Client\\Benchline.Client.csproj",
+        "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Client\\Benchline.Client.csproj",
         "packagesPath": "C:\\Users\\aidyn\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Client\\obj\\",
+        "outputPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Client\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -882,14 +882,14 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Components\\Benchline.Components.csproj": {
-                "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Components\\Benchline.Components.csproj"
+              "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Components\\Benchline.Components.csproj": {
+                "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Components\\Benchline.Components.csproj"
               },
-              "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Contracts\\Benchline.Contracts.csproj": {
-                "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Contracts\\Benchline.Contracts.csproj"
+              "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Contracts\\Benchline.Contracts.csproj": {
+                "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Contracts\\Benchline.Contracts.csproj"
               },
-              "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Showcase\\Benchline.Showcase.csproj": {
-                "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Showcase\\Benchline.Showcase.csproj"
+              "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Showcase\\Benchline.Showcase.csproj": {
+                "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Showcase\\Benchline.Showcase.csproj"
               }
             }
           }
@@ -1248,14 +1248,14 @@
         }
       }
     },
-    "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Components\\Benchline.Components.csproj": {
+    "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Components\\Benchline.Components.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Components\\Benchline.Components.csproj",
+        "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Components\\Benchline.Components.csproj",
         "projectName": "Benchline.Components",
-        "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Components\\Benchline.Components.csproj",
+        "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Components\\Benchline.Components.csproj",
         "packagesPath": "C:\\Users\\aidyn\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Components\\obj\\",
+        "outputPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Components\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1275,8 +1275,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Contracts\\Benchline.Contracts.csproj": {
-                "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Contracts\\Benchline.Contracts.csproj"
+              "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Contracts\\Benchline.Contracts.csproj": {
+                "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Contracts\\Benchline.Contracts.csproj"
               }
             }
           }
@@ -1598,14 +1598,14 @@
         }
       }
     },
-    "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Contracts\\Benchline.Contracts.csproj": {
+    "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Contracts\\Benchline.Contracts.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Contracts\\Benchline.Contracts.csproj",
+        "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Contracts\\Benchline.Contracts.csproj",
         "projectName": "Benchline.Contracts",
-        "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Contracts\\Benchline.Contracts.csproj",
+        "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Contracts\\Benchline.Contracts.csproj",
         "packagesPath": "C:\\Users\\aidyn\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Contracts\\obj\\",
+        "outputPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Contracts\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1938,14 +1938,14 @@
         }
       }
     },
-    "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Domain\\Benchline.Domain.csproj": {
+    "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Domain\\Benchline.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Domain\\Benchline.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Domain\\Benchline.Domain.csproj",
         "projectName": "Benchline.Domain",
-        "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Domain\\Benchline.Domain.csproj",
+        "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Domain\\Benchline.Domain.csproj",
         "packagesPath": "C:\\Users\\aidyn\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Domain\\obj\\",
+        "outputPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -2278,14 +2278,14 @@
         }
       }
     },
-    "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Infrastructure\\Benchline.Infrastructure.csproj": {
+    "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Infrastructure\\Benchline.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Infrastructure\\Benchline.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Infrastructure\\Benchline.Infrastructure.csproj",
         "projectName": "Benchline.Infrastructure",
-        "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Infrastructure\\Benchline.Infrastructure.csproj",
+        "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Infrastructure\\Benchline.Infrastructure.csproj",
         "packagesPath": "C:\\Users\\aidyn\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Infrastructure\\obj\\",
+        "outputPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -2305,8 +2305,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Application\\Benchline.Application.csproj": {
-                "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Application\\Benchline.Application.csproj"
+              "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Application\\Benchline.Application.csproj": {
+                "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Application\\Benchline.Application.csproj"
               }
             }
           }
@@ -2632,14 +2632,14 @@
         }
       }
     },
-    "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Showcase\\Benchline.Showcase.csproj": {
+    "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Showcase\\Benchline.Showcase.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Showcase\\Benchline.Showcase.csproj",
+        "projectUniqueName": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Showcase\\Benchline.Showcase.csproj",
         "projectName": "Benchline.Showcase",
-        "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Showcase\\Benchline.Showcase.csproj",
+        "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Showcase\\Benchline.Showcase.csproj",
         "packagesPath": "C:\\Users\\aidyn\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Showcase\\obj\\",
+        "outputPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Showcase\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -2659,8 +2659,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Components\\Benchline.Components.csproj": {
-                "projectPath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Components\\Benchline.Components.csproj"
+              "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Components\\Benchline.Components.csproj": {
+                "projectPath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Components\\Benchline.Components.csproj"
               }
             }
           }

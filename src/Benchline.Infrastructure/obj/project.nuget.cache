@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "aPUCe6nL5tc=",
+  "dgSpecHash": "5pOJgdkP8Oc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\aidyn\\Desktop\\IFP_FINAL\\src\\Benchline.Infrastructure\\Benchline.Infrastructure.csproj",
+  "projectFilePath": "C:\\Users\\aidyn\\Desktop\\Benchline\\src\\Benchline.Infrastructure\\Benchline.Infrastructure.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\aidyn\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.15\\microsoft.data.sqlite.core.10.0.15.nupkg.sha512",
     "C:\\Users\\aidyn\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.15\\microsoft.entityframeworkcore.10.0.15.nupkg.sha512",
