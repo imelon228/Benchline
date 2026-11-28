@@ -1,0 +1,15 @@
+services:
+  benchline:
+    build: .
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Demo
+      ASPNETCORE_HTTP_PORTS: 8080
+      ConnectionStrings__Workshop: Data Source=/data/workshop.db
+      Workshop__DemoPassword: ${BENCHLINE_DEMO_PASSWORD:-Benchline-Demo!26}
+      Workshop__KeyPath: /data/keys
+    volumes:
+      - workshop:/data
+volumes:
+  workshop:

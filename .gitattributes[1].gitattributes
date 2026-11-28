@@ -1,0 +1,20 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.pptx binary
+*.woff2 binary
+**/bin export-ignore
+**/obj export-ignore
+**/node_modules export-ignore
+**/.vs export-ignore
+**/.idea export-ignore
+**/TestResults export-ignore
+**/test-results export-ignore
+**/playwright-report export-ignore
+**/coverage export-ignore
+**/.env export-ignore
+**/.env.* export-ignore
+*.db export-ignore
+*.db-* export-ignore
+*.sqlite export-ignore
+*.sqlite-* export-ignore
