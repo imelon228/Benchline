@@ -1,4 +1,12 @@
+Final project for the course: Introduction to Functional programming
+
+Aidyn Yeskendirov and Shakhriyar Yerzhanov
+
+IT-2504
+
 # Benchline
+
+https://benchline-2jhh.onrender.com/
 
 Benchline is a workshop scheduling and outage-recovery application for a university makerspace. Members reserve equipment, technicians report outages, and coordinators review and publish replacement plans. The recovery planner matches displaced bookings to compatible future slots while respecting each member's deadline.
 
