@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Benchline.Contracts")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+36ce067bc1953485ea2f1723d048c48c6c69e18c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Benchline.Contracts")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Benchline.Contracts")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

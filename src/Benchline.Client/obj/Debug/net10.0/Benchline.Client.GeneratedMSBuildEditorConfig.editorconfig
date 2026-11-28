@@ -18,49 +18,49 @@ build_property.EntryPointFilePath =
 build_property._SupportedPlatformList = browser
 build_property.RootNamespace = Benchline.Client
 build_property.RootNamespace = Benchline.Client
-build_property.ProjectDir = C:\Users\aidyn\Desktop\IFP_FINAL\src\Benchline.Client\
+build_property.ProjectDir = C:\Users\aidyn\Desktop\Benchline\src\Benchline.Client\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = false
 build_property.RazorLangVersion = 10.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\aidyn\Desktop\IFP_FINAL\src\Benchline.Client
+build_property.MSBuildProjectDirectory = C:\Users\aidyn\Desktop\Benchline\src\Benchline.Client
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/aidyn/Desktop/IFP_FINAL/src/Benchline.Client/App.razor]
+[C:/Users/aidyn/Desktop/Benchline/src/Benchline.Client/App.razor]
 build_metadata.AdditionalFiles.TargetPath = QXBwLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/aidyn/Desktop/IFP_FINAL/src/Benchline.Client/Pages/AuditLog.razor]
+[C:/Users/aidyn/Desktop/Benchline/src/Benchline.Client/Pages/AuditLog.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXVkaXRMb2cucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/aidyn/Desktop/IFP_FINAL/src/Benchline.Client/Pages/BookingDialog.razor]
+[C:/Users/aidyn/Desktop/Benchline/src/Benchline.Client/Pages/BookingDialog.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQm9va2luZ0RpYWxvZy5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/aidyn/Desktop/IFP_FINAL/src/Benchline.Client/Pages/BookingsList.razor]
+[C:/Users/aidyn/Desktop/Benchline/src/Benchline.Client/Pages/BookingsList.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQm9va2luZ3NMaXN0LnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/aidyn/Desktop/IFP_FINAL/src/Benchline.Client/Pages/Home.razor]
+[C:/Users/aidyn/Desktop/Benchline/src/Benchline.Client/Pages/Home.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSG9tZS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/aidyn/Desktop/IFP_FINAL/src/Benchline.Client/Pages/RecoveryDialog.razor]
+[C:/Users/aidyn/Desktop/Benchline/src/Benchline.Client/Pages/RecoveryDialog.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVjb3ZlcnlEaWFsb2cucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/aidyn/Desktop/IFP_FINAL/src/Benchline.Client/Pages/RecoveryQueue.razor]
+[C:/Users/aidyn/Desktop/Benchline/src/Benchline.Client/Pages/RecoveryQueue.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVjb3ZlcnlRdWV1ZS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/aidyn/Desktop/IFP_FINAL/src/Benchline.Client/Pages/WorkshopHeader.razor]
+[C:/Users/aidyn/Desktop/Benchline/src/Benchline.Client/Pages/WorkshopHeader.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcV29ya3Nob3BIZWFkZXIucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/aidyn/Desktop/IFP_FINAL/src/Benchline.Client/_Imports.razor]
+[C:/Users/aidyn/Desktop/Benchline/src/Benchline.Client/_Imports.razor]
 build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
