@@ -1,0 +1,12 @@
+.git
+**/bin
+**/obj
+**/node_modules
+**/TestResults
+**/playwright-report
+**/test-results
+coverage
+**/*.db*
+**/.env*
+.vs
+.idea
